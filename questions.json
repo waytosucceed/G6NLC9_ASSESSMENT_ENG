@@ -1,0 +1,561 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "Homophones",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Which word correctly completes the sentence?<br> \"I couldn't _____ the excitement in her voice.\"",
+    "options": [
+      { "text": "bare" },
+      { "text": "bear" },
+      { "text": "bair" },
+      { "text": "beare" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the correct word for the sentence:<br> \"The _____ of the mountain was covered in snow.\"",
+    "options": [
+      { "text": "peek" },
+      { "text": "pique" },
+      { "text": "peak" },
+      { "text": "peack" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Select the appropriate word to fill in the blank:<br> \"She walked down the church _____ on her wedding day.\"",
+    "options": [
+      { "text": "aisle" },
+      { "text": "isle" },
+      { "text": "I'll" },
+      { "text": "ail" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "The knight swore to _____ allegiance to the king.",
+    "options": [
+      { "text": "pledge" },
+      { "text": "pled" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "I need to _____ these clothes before I can wear them.",
+    "options": [
+      { "text": "dye" },
+      { "text": "die" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "She decided to _____ her hair to make it look neater.",
+    "options": [
+      { "text": "braid" },
+      { "text": "brayed" }
+    ],
+    "answer": 0
+  }
+]
+
+    
+    },
+    {
+      "heading": "Synonyms",
+      "questions": [
+  {
+    "questionNo": 7,
+    "question": "Which word is a synonym for \"courageous\"?",
+    "options": [
+      { "text": "cowardly" },
+      { "text": "brave" },
+      { "text": "timid" },
+      { "text": "fearful" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Choose the synonym for \"exhausted\":",
+    "options": [
+      { "text": "energetic" },
+      { "text": "tired" },
+      { "text": "excited" },
+      { "text": "lively" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Select the word that is a synonym for \"ecstatic\":",
+    "options": [
+      { "text": "delighted" },
+      { "text": "sad" },
+      { "text": "angry" },
+      { "text": "bored" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Select the appropriate synonym for the word given in the bracket:<br> She was _____ (prepared) for the test, having studied diligently for weeks.",
+    "options": [
+      { "text": "unprepared" },
+      { "text": "ready" },
+      { "text": "unfit" },
+      { "text": "incapable" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Select the appropriate synonym for the word given in the bracket:<br> The movie was a _____ (massive) disappointment, failing to live up to expectations.",
+    "options": [
+      { "text": "tiny" },
+      { "text": "colossal" },
+      { "text": "minuscule" },
+      { "text": "massive" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Select the appropriate synonym for the word given in the bracket:<br> Despite her _______ (energetic) efforts, she couldn't convince her friend to change his mind.",
+    "options": [
+      { "text": "feeble" },
+      { "text": "robust" },
+      { "text": "vigorous" },
+      { "text": "weak" }
+    ],
+    "answer": 2
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Antonyms",
+      "questions": [
+  {
+    "questionNo": 13,
+    "question": "Which word is an antonym for \"generous\"?",
+    "options": [
+      { "text": "kind" },
+      { "text": "stingy" },
+      { "text": "giving" },
+      { "text": "charitable" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the antonym for \"honest\":",
+    "options": [
+      { "text": "truthful" },
+      { "text": "sincere" },
+      { "text": "deceptive" },
+      { "text": "trustworthy" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Select the word that is an antonym for \"brave\":",
+    "options": [
+      { "text": "courageous" },
+      { "text": "fearless" },
+      { "text": "cowardly" },
+      { "text": "heroic" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the sentence that contains the antonym of the word 'diligent':",
+    "options": [
+      { "text": "The worker was always punctual and hardworking." },
+      { "text": "She approached the project with dedication and focus." },
+      { "text": "He had a lazy attitude towards his responsibilities." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Select the sentence that includes the antonym of the word 'conceal':",
+    "options": [
+      { "text": "She tried to hide her true feelings from her friends." },
+      { "text": "The magician revealed his secret trick to the audience." },
+      { "text": "The spy attempted to disguise his identity." }
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Nouns and their kinds",
+      "questions": [
+  {
+    "questionNo": 18,
+    "question": "Which of the following is a concrete noun?",
+    "options": [
+      { "text": "happiness" },
+      { "text": "bravery" },
+      { "text": "pencil" },
+      { "text": "love" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Which of the following is a collective noun?",
+    "options": [
+      { "text": "team" },
+      { "text": "happiness" },
+      { "text": "dog" },
+      { "text": "milk" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which of the following is a countable noun?",
+    "options": [
+      { "text": "water" },
+      { "text": "furniture" },
+      { "text": "apple" },
+      { "text": "sugar" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "\"Herd\" is a collective noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "\"Table\" is a proper noun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "Which of the following is an abstract noun?",
+    "options": [
+      { "text": "tree" },
+      { "text": "laughter" },
+      { "text": "chair" },
+      { "text": "computer" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Pronouns and their kinds",
+      "questions": [
+  {
+    "questionNo": 24,
+    "question": "Which of the following is a possessive pronoun?",
+    "options": [
+      { "text": "he" },
+      { "text": "him" },
+      { "text": "his" },
+      { "text": "himself" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "Name the highlighted pronoun in the following sentence:<br> \"The book <b style='color:blue'>that</b> I borrowed from the library is due next week.\"",
+    "options": [
+      { "text": "Demonstrative" },
+      { "text": "Reflexive" },
+      { "text": "Relative" },
+      { "text": "Possessive" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "question": "\"Them\" is a demonstrative pronoun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "\"Ourselves\" is a reflexive pronoun.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": "Which of the following is a demonstrative pronoun?",
+    "options": [
+      { "text": "this" },
+      { "text": "his" },
+      { "text": "we" },
+      { "text": "whom" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": "Which sentence uses a reflexive pronoun correctly?",
+    "options": [
+      { "text": "She gave the book to herself." },
+      { "text": "He did it by him." },
+      { "text": "They are going by theirselves." },
+      { "text": "I will do it by me." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "question": "Which of the following is a relative pronoun?",
+    "options": [
+      { "text": "we" },
+      { "text": "which" },
+      { "text": "her" },
+      { "text": "those" }
+    ],
+    "answer": 1
+  }
+]
+
+
+        
+    },
+    {
+      "heading": "Adjectives and their types",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": "Which type of adjective is used in the following sentence? <br>\"The red car is parked in the garage.\"",
+    "options": [
+      { "text": "Quantitative Adjective" },
+      { "text": "Qualitative Adjective" },
+      { "text": "Demonstrative Adjective" },
+      { "text": "Possessive Adjective" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "Choose the interrogative adjective in the following sentence:<br> \"Whose bag is this?\"",
+    "options": [
+      { "text": "bag" },
+      { "text": "is" },
+      { "text": "this" },
+      { "text": "Whose" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 33,
+    "question": "Identify the highlighted adjective in the following sentence:<br> \"She brought <b style='color:blue'>her</b> own lunch to school.\"",
+    "options": [
+      { "text": "Quantitative" },
+      { "text": "Demonstrative" },
+      { "text": "Possessive" },
+      { "text": "Interrogative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 34,
+    "question": "\"Few\" is a quantitative adjective.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "question": "\"Those\" is a possessive adjective.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 36,
+    "question": "\"Some\" is an interrogative adjective.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+    },
+    {
+      "heading": "Verbs",
+      "questions": [
+  {
+    "questionNo": 37,
+    "question": "Which type of verb is used in the following sentence?<br> \"She sang a beautiful song.\"",
+    "options": [
+      { "text": "Transitive Verb" },
+      { "text": "Intransitive Verb" },
+      { "text": "Primary Auxiliary Verb" },
+      { "text": "Modal Auxiliary Verb" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 38,
+    "question": "Choose the intransitive verb in the following sentence:<br> \"The baby slept soundly through the night.\"",
+    "options": [
+      { "text": "baby" },
+      { "text": "slept" },
+      { "text": "soundly" },
+      { "text": "night" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 39,
+    "question": "Identify the highlighted verb in the following sentence:<br> \"You <b style='color:blue'>should</b> finish your homework before playing video games.\"",
+    "options": [
+      { "text": "Modal auxiliary verbs" },
+      { "text": "Primary auxiliary verbs" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 40,
+    "question": "\"Can\" is a transitive verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 41,
+    "question": "\"Laugh\" is an intransitive verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 42,
+    "question": "\"Has\" is a modal auxiliary verb.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  }
+]
+
+
+      
+      
+    },
+    {
+      "heading": "Adverbs and their types",
+      "questions": [
+  {
+    "questionNo": 43,
+    "question": "Conjunctive Adverbs are used to join two independent clauses.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 44,
+    "question": "Which of the following is an adverb of manner?",
+    "options": [
+      { "text": "quickly" },
+      { "text": "tomorrow" },
+      { "text": "outside" },
+      { "text": "never" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 45,
+    "question": "Which of the following is an adverb of time?",
+    "options": [
+      { "text": "silently" },
+      { "text": "now" },
+      { "text": "here" },
+      { "text": "nearby" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 46,
+    "question": "Which of the following is an adverb of frequency?",
+    "options": [
+      { "text": "very" },
+      { "text": "always" },
+      { "text": "there" },
+      { "text": "happily" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 47,
+    "question": "\"Extremely\" is an adverb of degree.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 48,
+    "question": "Which of the following is a conjunctive adverb?",
+    "options": [
+      { "text": "however" },
+      { "text": "slowly" },
+      { "text": "today" },
+      { "text": "somewhere" }
+    ],
+    "answer": 0
+  }
+]
+   
+    }
+  ]
+}
